@@ -213,8 +213,8 @@ Definition note: `recovery` excludes active attempts to intercept the ball.
 Example:
 
 ```text
-frame 400: recovery right 0.62
-frame 403: interception right 0.56
+frame 400: recovery 0.62
+frame 403: interception 0.56
 ```
 
 Keep `recovery` because the higher-weight `interception` is not clearly stronger.
@@ -356,8 +356,8 @@ unmatched scorer penalties after context cleanup.
 Example:
 
 ```text
-frame 686: pass right 0.93
-frame 713: pass right 0.38
+frame 686: pass 0.93
+frame 713: pass 0.38
 ```
 
 With the default `pass` floor of `0.40`, the second low-confidence pass is removed.
